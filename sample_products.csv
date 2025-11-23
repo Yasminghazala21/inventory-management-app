@@ -1,0 +1,9 @@
+﻿name,unit,category,brand,stock,status,image
+Laptop,piece,Electronics,Dell,25,In Stock,
+Mouse,piece,Electronics,Logitech,100,In Stock,
+Keyboard,piece,Electronics,Corsair,75,In Stock,
+Monitor,piece,Electronics,Samsung,30,In Stock,
+Office Chair,piece,Furniture,Herman Miller,15,In Stock,
+Desk,piece,Furniture,IKEA,10,In Stock,
+Notebook,pack,Stationery,Moleskine,200,In Stock,
+Pen,box,Stationery,Pilot,500,In Stock,
